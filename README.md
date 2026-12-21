@@ -43,7 +43,7 @@ You need:
 In Claude Code, run:
 
 ```
-/plugin marketplace add YOUR_GITHUB_USERNAME/antigravity-tools
+/plugin marketplace add akkharolia/antigravity-tools
 /plugin install antigravity-tools@antigravity-tools
 ```
 
